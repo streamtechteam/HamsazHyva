@@ -1,0 +1,299 @@
+<html lang="fa-ir">
+  <head>
+    <link rel="stylesheet" href="./libs/bootstrap.min.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./libs/font-awesome/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="libs/bootstrap-icons/bootstrap-icons.min.css"
+    />
+    <script src="./libs/bootstrap.min.js"></script>
+  </head>
+
+  <body>
+    <header class="header flex-center">
+      <div class="header__actions flex-center">
+        <button id="login-btn" class="hamsaz-btn btn--login flex-center">
+          <div class="btn__text">
+            <span style="color: white">ورود / ثبت نام</span>
+          </div>
+          <img src="./media/icons/user.svg" class="icon-24" alt="user icon" />
+        </button>
+
+        <button id="phone-number-btn" class="hamsaz-btn btn--phone flex-center">
+          <img src="./media/icons/call.svg" class="icon-24" alt="call icon" />
+          <div class="btn__text">
+            <span>۰۳۵-۳۸۳۴۲۳۱۷</span>
+          </div>
+        </button>
+      </div>
+
+      <nav class="header__menu flex-center">
+        <span class="nav-link">پروژه ها</span>
+        <span class="nav-link">تالار خرید و فروش</span>
+        <span class="nav-link">اعتبارسنجی</span>
+        <span class="nav-link">وبلاگ</span>
+        <span class="nav-link">سوالات متداول</span>
+        <span class="nav-link">تماس با ما</span>
+      </nav>
+
+      <img
+        src="./media/icons/hamsaz.svg"
+        alt="hamsaz logo"
+        class="header__logo"
+      />
+    </header>
+
+    <section class="section-intro">
+      <div class="section-intro__content flex-center">
+        <div class="section-intro__image">
+          <img src="./media/icons/hand_lamp.svg" alt="lamp icon" />
+        </div>
+        <div class="section-intro__text">
+          <span class="section-intro__subtitle">سوالات متداول</span>
+          <span class="section-intro__title">همه چیزهایی که باید بدانید</span>
+          <span class="section-intro__description">
+            در این بخش سعی کرده ایم به رایج‌ترین پرسش‌هایی که در ذهن دارید
+            پاسخ‌های کوتاه و مستقیم بدهیم تا سریع‌تر به اطلاعات مورد نیازتان
+            دسترسی پیدا کنید. اگر سوالی دارید که اینجا نیست، با ما در تماس
+            باشید!
+          </span>
+        </div>
+      </div>
+
+      <!-- <div class="section-intro__search"> -->
+      <div class="search-box">
+        <div class="search-box__icon flex-center">
+          <img src="./media/icons/search-normal.svg" alt="search icon" />
+        </div>
+        <input
+          type="text"
+          class="search-box__input"
+          placeholder="جستجو کنید..."
+        />
+      </div>
+      <!-- </div> -->
+    </section>
+
+    <section class="faq">
+      <div class="faq__list">
+        
+        <div class="faq__header flex-center">
+          <span class="faq__title">سوالات عمومی</span>
+          <img
+            src="./media/icons/person-circle-question-circle.svg"
+            class="icon-40"
+            alt="faq icon"
+          />
+        </div>
+
+        <div class="faq__items">
+          <div class="faq-item">
+            <button class="faq-item__icon flex-center">
+              <img src="./media/icons/minus.svg" alt="minus icon" />
+            </button>
+            <div class="faq-item__content">
+              <span class="faq-item__question">همساز هیوا چیست؟</span>
+              <span class="faq-item__answer"
+                >همساز هیوا یک پلتفرم تامین مالی جمعی در حوزه املاک و مستغلات
+                است، که به منظور فراهم آوردن منابع مالی برای سازندگان املاک و
+                پروژه های ساختمانی از طریق سرمایه های خرد مردمی طراحی و توسعه
+                داده شده است.</span
+              >
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__icon flex-center">
+              <img src="./media/icons/plus.svg" alt="minus icon" />
+            </button>
+            <div class="faq-item__content">
+              <span class="faq-item__question"
+                >سرمایه گذاری در همساز هیوا چگونه انجام می شود؟</span
+              >
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__icon flex-center">
+              <img src="./media/icons/plus.svg" alt="minus icon" />
+            </button>
+            <div class="faq-item__content">
+              <span class="faq-item__question"
+                >محل درآمد همساز هیوا از کجاست؟</span
+              >
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__icon flex-center">
+              <img src="./media/icons/plus.svg" alt="minus icon" />
+            </button>
+            <div class="faq-item__content">
+              <span class="faq-item__question"
+                >همساز هیوا چگونه کار می کند؟</span
+              >
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__icon flex-center">
+              <img src="./media/icons/plus.svg" alt="minus icon" />
+            </button>
+            <div class="faq-item__content">
+              <span class="faq-item__question">تامین مالی جمعی چیست؟</span>
+            </div>
+          </div>
+          <!-- Repeat .faq-item for other questions -->
+        </div>
+      </div>
+
+      <aside class="faq__categories">
+        <button id="faq-category-1" class="faq-category faq-category--active flex-center">
+          <span class="faq-category__title" style="color: white"
+            >سوالات عمومی</span
+          >
+          <img
+            src="./media/icons/person-circle-question.svg"
+            alt="category icon"
+          />
+        </button>
+
+        <button id="faq-category-2" class="faq-category flex-center" onclick="update_faq_items(2)">
+          <span class="faq-category__title"
+            >سوالات سرمایه گذاران (خریداران)</span
+          >
+          <img src="./media/icons/building-user.svg" alt="category icon" />
+        </button>
+
+        <button id="faq-category-3" class="faq-category flex-center" onclick="update_faq_items(3)">
+          <span class="faq-category__title"
+            >سوالات سرمایه پذیران (سازندگان)</span
+          >
+          <img src="./media/icons/user-tie.svg" alt="category icon" />
+        </button>
+      </aside>
+    </section>
+
+    <section class="contact-us">
+      <div class="contact-us__content">
+        <button class="contact-us__contact-buttton">
+          <span class="contact-us__contact-buttton__text">تماس با ما</span>
+        </button>
+        <button class="contact-us__policy-button">
+          <span class="contact-us__policy-button__text">قوانین و مقررات</span>
+        </button>
+        <div class="contact-us__text">
+          <div class="contact-us__title-container">
+            <span class="contact-us__title">آیا هنوز سوال دارید؟</span>
+            <span class="contact-us__subtitle"
+              >اگر پاسخ سوالتان را پیدا نکرده اید، می توانید با ما تماس بگیرید
+              یا قوانین و مقررات سایت را مطالعه کنید.
+            </span>
+          </div>
+          <div>
+            <img src="./media/icons/big-question-mark.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__quick-links flex-column w-100">
+        <div
+          class="footer__quick-links__content flex-row align-items-center justify-content-between w-100"
+        >
+          <div class="footer__quick-links__row">
+            <div class="footer__quick-links__col">
+              <span class="footer__title">مجوز ها</span>
+              <div class="footer__licenses">
+                <div class="footer__licenses__rectengle">
+                  <img
+                    class="footer__licenses__icon"
+                    style="width: 40%"
+                    src="./media/icons/yazd-university-logo.png"
+                    alt=""
+                  />
+                </div>
+                <div class="footer__licenses__rectengle">
+                  <img
+                    class="footer__licenses__icon"
+                    src="media/icons/park-logo.png"
+                  />
+                </div>
+                <div class="footer__licenses__rectengle">
+                  <img
+                    class="footer__licenses__icon"
+                    src="media/icons/etehadie.png"
+                  />
+                </div>
+                <div class="footer__licenses__rectengle">
+                  <img
+                    class="footer__licenses__icon"
+                    src="media/icons/nezam-senfi-logo.png"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="footer__quick-links__col justify-content-start">
+              <span class="footer__title">ارتباطات</span>
+              <span class="footer__subtitle-with-icon">
+                <span class="footer__subtitle"> 035-38342317 </span>
+                <img src="./media/icons/call.svg" alt="" />
+              </span>
+              <span class="footer__subtitle-with-icon">
+                <span class="footer__subtitle"
+                  >یزد، صفائیه، بلوار دانشگاه، ساختمان فناوری دو</span
+                >
+                <img src="./media/icons/location.svg" alt="" />
+              </span>
+              <span class="footer__subtitle-with-icon">
+                <span class="footer__subtitle">8915818411</span>
+                <img src="./media/icons/sms.svg" alt="" />
+              </span>
+            </div>
+            <div class="footer__quick-links__col">
+              <span class="footer__title">همساز هیوا</span>
+              <span class="footer__subtitle">درباره ما</span>
+              <span class="footer__subtitle">تماس با ما</span>
+              <span class="footer__subtitle">قوانین و مقررات</span>
+            </div>
+            <div class="footer__quick-links__col">
+              <span class="footer__title">دسترسی سریع</span>
+              <span class="footer__subtitle">تالار خرید و فروش</span>
+              <span class="footer__subtitle">اعتبارسنجی دارایی</span>
+              <span class="footer__subtitle">سوالات متداول</span>
+              <span class="footer__subtitle">وبلاگ</span>
+            </div>
+          </div>
+          <img src="media/icons/hamsaz-titled.svg" alt="" />
+        </div>
+        <div class="footer__social-media justify-content-between">
+          <div class="footer__social-media__icons">
+            <img src="./media/icons/eitaa.svg" alt="" />
+            <img src="./media/icons/linkedin.svg" alt="" />
+            <img src="./media/icons/whatsapp.svg" alt="" />
+            <img src="./media/icons/instagram.svg" alt="" />
+          </div>
+
+          <div style="border: 1px solid #cbcbcb; width: 60%"></div>
+          <span class="footer__blue-title">
+            ما را در شبکه های اجتماعی دنبال کنید!
+          </span>
+        </div>
+      </div>
+      <div class="footer__description" style="direction: rtl">
+        <span class="footer__title">همساز هیوا</span>
+        <div>
+          <span class="footer__subtitle">
+            لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با
+            استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در
+            ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز
+            است.لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با
+            استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در
+            ستون و سطرآنچنان که لازم است.
+          </span>
+          <!-- <button></button> -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

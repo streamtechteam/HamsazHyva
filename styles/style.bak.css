@@ -1,0 +1,441 @@
+@font-face {
+    font-family: "Estedad";
+    src: url("../media/fonts/Estedad-Regular.ttf") format("truetype");
+}
+
+/* body {
+    direction: rtl;
+} */
+
+#header {
+    /* display: flex ;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #ffffff;
+    padding-left: 80;
+    padding-right: 80;
+    padding-top: 16;
+    padding-bottom: 16;
+    font-family: "Estedad";
+    gap: 32px; */
+    display: flex;
+    /* width: 1440px; */
+    padding: var(--S, 16px) var(--XXXL, 80px);
+    /* justify-content: flex-end; */
+    align-items: center;
+    /* gap: 0 var(--S, 16px); */
+}
+
+#header_container_1 {
+    /* margin-top: 8px !important;
+    margin-bottom: 8px !important; */
+    /* padding-top: 8px !important; 
+    padding-bottom: 8px !important; */
+
+    gap: var(--L, 24px);
+    display: flex !important;
+    align-items: center !important;
+}
+
+#header_container_2 {
+    font-family: "Estedad-FD";
+    display: flex;
+    margin-left: auto;
+    margin-right: 20px;
+    gap: var(--L, 24px);
+    align-items: center;
+}
+
+.hamsaz-btn {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    width: 154px;
+    height: 56px;
+    background-color: #10A1D5;
+    border-radius: 8px;
+    border: #10A1D5 solid 1px;
+    /* padding: 16px; */
+    font-size: 14px;
+}
+
+.hamsaz-btn:hover {
+    background-color: #1293c2;
+    border: #1293c2 solid 1px;
+}
+
+/* .hamsaz-btn: {
+    background-color: #0e7b9f;
+
+} */
+
+#login_btn div span {
+    text-align: right;
+
+    /* Label/Large */
+    font-family: "Estedad-FD";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    /* 142.857% */
+}
+
+#login_btn div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8px;
+    gap: 0;
+}
+
+#login_btn img {
+    display: flex;
+    width: 24px;
+    height: 24px;
+    justify-content: center;
+    align-items: center;
+    width: 24;
+    height: 24;
+    flex-shrink: 0;
+}
+
+#phone_number_btn div span {
+    color: var(--Text-Regular, #444746);
+    text-align: right;
+
+    /* M2/Bold */
+    font-family: "Estedad-FD";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+    /* 171.429% */
+}
+
+#phone_number_btn div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8px;
+    gap: 0;
+}
+
+#phone_number_btn {
+    background-color: transparent;
+    border: 0px none
+}
+
+#hamsaz-span {
+    color: var(--Text-Darkest, #191A1A);
+
+    /* M2/Regular */
+    font-family: "Estedad-FD";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    /* 171.429% */
+}
+
+#section_1 {
+    display: flex;
+    flex-direction: column;
+    padding: 70px var(--XXXL, 80px);
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--XXS, 8px);
+    align-self: stretch;
+    background: var(--Background-Primary-Button, #EFFAFE);
+}
+
+#section_1_container_1_and_2 {
+    display: flex;
+    /* padding: 70px var(--XXXL, 80px); */
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--XXS, 8px);
+    align-self: stretch;
+    background: var(--Background-Primary-Button, #EFFAFE);
+}
+
+#section_1_container_2 {
+    display: flex;
+    padding: 0 var(--Flat, 0);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 8px;
+    flex: 1 0 0;
+}
+
+#section_1_container_3 {
+    display: flex;
+    width: 100%;
+    height: 56px;
+    /* padding: 0 var(--XXXL, 80px); */
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+    top: 98px;
+}
+
+#section_1_container_3_input_container {
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    direction: rtl;
+    display: flex;
+    width: 100%;
+    height: 56px;
+    /* padding: 0 var(--XXXL, 80px); */
+    /* flex-direction: row; */
+    /* align-items: flex-start; */
+    /* gap: 10px; */
+
+}
+
+#section_1_container_3_input_container img {
+    font-size: 10px;
+}
+
+#section_1_container_3_input_container div {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#section_1_container_3_input {
+    border-radius: 8px;
+    border: 0px none;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    direction: rtl;
+    display: flex;
+    /* height: 56px; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: var(--XXXS, 4px);
+    /* flex-shrink: 0; */
+    align-self: stretch;
+    flex: 1;
+
+    color: var(--Text-Light, #999D9C);
+    text-align: right;
+
+    /* Body/Large */
+    font-family: "Estedad-FD";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    /* 150% */
+}
+
+
+#section_1_container_2_span_1 {
+    color: var(--Key-Secondary-Secondary, #F09400);
+    text-align: right;
+
+    /* XL/Bold */
+    font-family: "Estedad-FD";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 36px;
+    /* 180% */
+}
+
+#section_1_container_2_span_2 {
+    color: var(--Text-Darkest, #191A1A);
+    text-align: right;
+
+    /* 4XL/Black */
+    font-family: "Estedad-FD";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 56px;
+    /* 155.556% */
+}
+
+
+
+#section_1_container_2_span_3 {
+    color: var(--Text-Regular, #444746);
+    text-align: right;
+
+    /* M1/Regular */
+    font-family: "Estedad-FD";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* 175% */
+}
+
+#section_2 {
+    display: flex;
+    padding: var(--XXXL, 80px) var(--XXXL, 80px) var(--XXL, 40px) var(--XXXL, 80px);
+    align-items: flex-start;
+    gap: var(--XXXL, 80px);
+    align-self: stretch;
+}
+
+#section_2_container_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--S, 16px);
+    flex: 1 0 0;
+}
+
+#section_2_container_1_div_1 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: var(--S, 16px);
+    align-self: stretch;
+}
+
+#section_2_container_1_div_1_span {
+    color: var(--Text-Dark, #242525);
+    text-align: right;
+
+    /* 2XL/Black */
+    font-family: "Estedad-FD";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 40px;
+    /* 166.667% */
+}
+
+#section_2_container_1_div_2 {
+    display: flex;
+    padding: var(--S, 16px);
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--XXS, 8px);
+    align-self: stretch;
+    border-radius: var(--Large, 16px);
+    border: 1px solid var(--Border-Regular, #DEDFDF);
+}
+
+.section_2_container_1_div_2_div {
+    display: flex;
+    padding: var(--S, 16px) var(--Flat, 0);
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: var(--XXS, 8px);
+    align-self: stretch;
+    border-bottom: 1px solid var(--Border-Regular, #DEDFDF);
+}
+
+#section_2_container_1_div_2_div_div_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--XXS, 8px);
+    flex: 1 0 0;
+}
+
+#section_2_container_1_div_2_div_div_2 {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    align-items: center;
+    gap: 10px;
+}
+
+#section_2_container_1_div_2_div_div_1_span_1 {
+    color: var(--Text-Dark, #242525);
+    text-align: right;
+
+    /* XL/Bold */
+    font-family: "Estedad-FD";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 36px;
+    /* 180% */
+
+}
+
+#section_2_container_1_div_2_div_div_1_span_2 {
+    color: var(--Text-Dark, #242525);
+    text-align: justify;
+
+    /* M1/Regular */
+    font-family: "Estedad-FD";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* 175% */
+}
+
+
+#section_2_container_2 {
+    display: flex;
+    padding: var(--Flat, 0);
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--S, 16px);
+}
+
+#section_2_container_2_section_1 {
+
+    display: flex;
+    padding: var(--S, 16px);
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--S, 16px);
+    align-self: stretch;
+    border-radius: var(--Small, 8px);
+    background: var(--Key-Primary-Primary, #10A1D5);
+}
+
+#section_2_container_2_section_2 {
+    display: flex;
+    padding: var(--S, 16px);
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--S, 16px);
+    align-self: stretch;
+    border-radius: var(--Small, 8px);
+    background: var(--Background-Regular, #F7F7F7);
+}
+
+#section_2_container_2_section_3 {
+    display: flex;
+    padding: var(--S, 16px);
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--S, 16px);
+    align-self: stretch;
+    border-radius: var(--Small, 8px);
+    background: var(--Background-Regular, #F7F7F7);
+}
+
+#section_2_container_2_section_1_span {
+    color: var(--Text-Regular, #FFFFFF);
+}
+
+.hamsaz-span-section-2-container-2 {
+    color: var(--Text-Regular, #444746);
+    text-align: right;
+
+    /* L/Bold */
+    font-family: "Estedad-FD";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+    /* 177.778% */
+}
